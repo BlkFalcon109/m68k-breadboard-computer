@@ -4,7 +4,7 @@
 * Date       :
 * Description: runs one LED from left to right and repeats
 *-----------------------------------------------------------
-    ORG    $1000
+    ORG    $01FE00
 START:                  ; first instruction of program
 
     MOVEQ #1,D0         ; initialize pattern register
