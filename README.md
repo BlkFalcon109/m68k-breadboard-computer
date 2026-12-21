@@ -1,4 +1,26 @@
-Contained are files for assembly programs written using EASy68k for my 68000-based breadboard computer.
-Additionally, .BIN files are included, which are the actual contents of the ROM used on the computer.
+# HOMEBREW MOTOROLA 68000 BREADBOARD COMPUTER
 
-The computer operates solely with a 68000 CPU with an 8 MHz clock, an M27C4002 ROM, and an 8 LED register.
+A custom-built 16-bit/32-bit breadboard computer powered by a Motorola 68000 CPU, programmed directly in 68k assembly. Built to explore computer architecture, address decoding, and bare-metal software development from the ground up.
+
+**insert picture of current breadboard build here**
+
+## Hardware Architecture
+* **CPU:** Motorola MC68HC000P-10 at 8 MHz
+* **Memory:** M27C4002-12 EPROM (512KB) + *unimplemented* 4x HM62256LP-70 SRAM (32KB)
+* **Address Decoding:** 74HC138 placed on A21-23
+* **I/O Interfaces:** 74HC573 d-latches on high data byte for 8 LEDs with 74HC00 and 74HC32 for glue logic
+
+## Programs
+
+### 1. One-Way Knight Rider
+A bare-metal assembly routine that sweeps an LED pattern left across the the output port and loops.
+* **Key Concepts** Memory-mapped I/O, bit-shifting, calibrated delay loops, and basic data register manipulation.
+
+### 2. Bouncing Ball Physics Simulation
+A kinematics simulation calculating position, velocity, gravity effects, ground collisions, and resting conditions.
+* **Key Concepts** Fixed-point arithmetic, conditions testing, calibrated delays to conserve perceived ball weight, psuedo-randomization, and display calculation.
+
+## Toolchain and Building
+* **Assembler:** EASy68K
+* **ROM Programmer:** XGecu T48
+* **Logic Analyzer:** LONELY BINARY 8-Channel 24-MHz 
