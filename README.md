@@ -6,7 +6,7 @@ A custom-built 16-bit/32-bit breadboard computer powered by a Motorola 68000 CPU
 
 ## Hardware Architecture
 * **CPU:** Motorola MC68HC000P-10 at 8 MHz
-* **Memory:** M27C4002-12 EPROM (512KB) + *unimplemented* 4x HM62256LP-70 SRAM (32KB)
+* **Memory:** M27C4002-12 EPROM (512KB) + *unimplemented* 4x HM62256LP-70 SRAM (4x 32KB)
 * **Address Decoding:** 74HC138 placed on A21-23
 * **I/O Interfaces:** 74HC573 d-latches on high data byte for 8 LEDs with 74HC00 and 74HC32 for glue logic
 
