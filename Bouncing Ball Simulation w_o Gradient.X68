@@ -2,7 +2,7 @@
 * Title      : Bouncing Ball Simulation w/o Gradient
 * Written by :
 * Date       :
-* Description: No external inputs
+* Description: physics simulation without external inputs
 *-----------------------------------------------------------
     ORG    $01FC00
     
