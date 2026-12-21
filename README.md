@@ -1,4 +1,4 @@
-# HOMEBREW MOTOROLA 68000 BREADBOARD COMPUTER
+# Homebrew Motorola 68000 Breadboard Computer
 
 A custom-built 16-bit/32-bit breadboard computer powered by a Motorola 68000 CPU, programmed directly in 68k assembly. Built to explore computer architecture, address decoding, and bare-metal software development from the ground up.
 
