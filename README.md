@@ -12,11 +12,15 @@ A custom-built 16-bit/32-bit breadboard computer powered by a Motorola 68000 CPU
 
 ## Programs
 
-### 1. One-Way Knight Rider
+### 1. Constant Alternating Pattern
+A two-line program which ouputted a constant value to the LED register to allow for hardware testing
+* **Key Concepts:** Address decoding, latching, basic value outputting, and loops. 
+
+### 2. One-Way Knight Rider
 A bare-metal assembly routine that sweeps an LED pattern left across the the output port and loops.
 * **Key Concepts:** Memory-mapped I/O, bit-shifting, calibrated delay loops, and basic data register manipulation.
 
-### 2. Bouncing Ball Physics Simulation
+### 3. Bouncing Ball Physics Simulation
 A kinematics simulation calculating position, velocity, gravity effects, ground collisions, and resting conditions.
 * **Key Concepts:** Fixed-point arithmetic, conditions testing, calibrated delays to conserve perceived ball weight, psuedo-randomization, and display calculation.
 
