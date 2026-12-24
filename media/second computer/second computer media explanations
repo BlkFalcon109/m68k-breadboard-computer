@@ -1,0 +1,6 @@
+Constant alternating pattern image - this shows the moment when my computer first ran, and it ran a program which just shifted $AA onto the LED register, or 10101010
+Dual computer test - this was how I attempted to test if my second build of the computer was even keeping the CPU alive, by hooking it up to my first build and comparing signals between the two
+Glue logic testing image - this was how I refined the glue logic for my LED latch when building the second version of the computer, using DIP switches to simulate CPU signals
+Second computer logic analyzer probing - this demonstrates how I used a logic analyzer to attempt to reveal issues within the computer, and identified extremely weird events, such as the ground rails going high
+Second computer - this photo is of the working second version of the computer, with improved glue logic and wiring, that is capable of actually executing code
+Separate ROM test - this shows how I identified the issue behind everything, by plugging my ROM into some DIP switches and LEDs and checking if it was outputting what is should've been (it wasn't)
