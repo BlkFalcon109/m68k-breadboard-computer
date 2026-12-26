@@ -27,4 +27,7 @@ A kinematics simulation calculating position, velocity, gravity effects, ground 
 ## Toolchain and Building
 * **Assembler:** EASy68K
 * **ROM Programmer:** XGecu T48
-* **Logic Analyzer:** LONELY BINARY 8-Channel 24-MHz 
+* **Logic Analyzer:** LONELY BINARY 8-Channel 24-MHz
+
+## Engineering Logs
+All major issues and design changes are included in the logs folder, organized by build and issue, not date. This provides an idea of the evolution of the computer throughout its build history.
