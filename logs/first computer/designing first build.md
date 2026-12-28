@@ -8,7 +8,7 @@ With that decision, I then shrunk the computer down to three breadboards and onl
 
 For the LEDs, I used the 74HC573, as I needed to be able to latch values onto the LED register when it was written to, otherwise it would flicker as the data bus changed state many times per second or read values from ROM. For glue logic, I originally used just one 74HC00, with the glue logic below.
 
-![First Computer Glue Logic](<media/first computer/first computer glue logic.png>)
+![First Computer Glue Logic](</media/first computer/first computer glue logic.png>)
 
 ## Plan
 With the design in mind, my next step was to establish a reliable power supply and write the first program before wiring up all the components and testing the computer.
