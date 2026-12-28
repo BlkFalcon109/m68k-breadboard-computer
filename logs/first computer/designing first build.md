@@ -14,4 +14,4 @@ For the LEDs, I used the 74HC573, as I needed to be able to latch values onto th
 With the design in mind, my next step was to establish a reliable power supply and write the first program before wiring up all the components and testing the computer.
 
 ## Hindsight
-Looking back, my plan for the computer was good, but my execution of the glue logic was really questionable. It was rather jimmy-rigged, and not built to work consistently, although the idea worked well in my head. This most definitely was one of the major issues in my first build, but having it fixed would not have made the computer work as it another very major
+Looking back, my plan for the computer was good, but my execution of the glue logic was really questionable. It was rather jerry-rigged, and not built to work consistently, although the idea worked well in my head. This most definitely was one of the major issues in my first build, but having it fixed would not have made the computer work as it another very major
