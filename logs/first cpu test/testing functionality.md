@@ -6,7 +6,7 @@ In order to test, I researched the values that pins should be ouputting and whic
 
 During research, I found that the RESET pin of the CPU needed to be asserted LOW for a minimum time before being held high, so I built a pull-up pushbutton to reset the pin. However, the pin continually pulled itself into a LOW or floating state despite an outside HIGH signal, indicating internal faults or bus errors. As such, I started to doubt whether the CPU was still functional.
 
-![First CPU Test](</media/first cpu test/original cpu test.png>)
+<image src="/media/first cpu test/original cpu test.png" alt="First CPU Test" width="300">
 
 ## Plan
 I continued to test, but started searching for online replacements, as the original website I purchased the CPU from did not stock it anymore. Also, I decided to rewire power for better supply to the CPU, as voltage levels were dropping through resistance in breadboard clips and jumper wires across the two breadboards I was then using.
