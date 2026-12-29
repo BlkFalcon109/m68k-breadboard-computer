@@ -24,6 +24,13 @@ A bare-metal assembly routine that sweeps an LED pattern left across the the out
 A kinematics simulation calculating position, velocity, gravity effects, ground collisions, and resting conditions.
 * **Key Concepts:** Fixed-point arithmetic, conditions testing, calibrated delays to conserve perceived ball weight, psuedo-randomization, and display calculation.
 
+## Builds
+This is the order of the current computer builds, so it doesn't get confusing when going through logs or media.
+1. First CPU Test
+2. Second CPU Test
+3. First Computer
+4. Second Computer
+
 ## Toolchain and Building
 * **Assembler:** EASy68K
 * **ROM Programmer:** XGecu T48
