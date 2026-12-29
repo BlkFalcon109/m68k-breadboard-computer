@@ -8,7 +8,7 @@ I then looked around my house and found an old iPhone charger, which was rated f
 
 To hook it up to the breadboards, I screwed one power and one ground wire from the phone charger into each of the terminals I had and hooked it up to one rail of the breadboard, jumping power and ground to the other rail with jumper wires. 100 uF caps were placed right by the terminal entrance to serve as large decoupling capacitors for each breadboard.
 
-![IPhone Power Supply](</media/first computer/breadboard with iphone power supply.png>)
+<image src="/media/first computer/breadboard with iphone power supply.png" alt="IPhone Power Supply" width="300">
 
 ## Plan
 With power then stabilized, I could focus on actual wiring and the first program. I also did some testing to ensure that the charger was actually supplying what it claimed to, since the adapter and cord were likely at least a decade old.

@@ -7,6 +7,7 @@ On the first few look-overs, I identified some small wiring errors, such as bein
 No matter what I tried, I couldn't get the computer to work, and sometimes the reset button didn't even do anything to the LED register, indicating that the CPU might not have been driving values onto the LEDs, but just that the LEDs were picking up noise.
 
 ![First Computer Issues](</media/first computer/first computer issue demo.gif>)
+<image src="/media/first computer/first computer issue demo.gif" alt="First Computer Issues" width="300">
 
 ## Plan
 Due to this completely irregular behavior, I ultimately decided to rewire the computer on different breadboards and check individual modules along the way.
