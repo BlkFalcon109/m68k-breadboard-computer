@@ -17,4 +17,5 @@ At this point, I had wired up the computer, stabilized power, and programmed the
 Looking back, this is what caused issues for the next month of debugging. The T48 programmer I had operated in little-endian, while the m68k worked in big-endian. This means that if I had byte 0 of the program as $FF and byte 1 as $00, then the m68k would expect to see $FF00, similar to how we read numbers. However the programmer actually wrote $00FF onto the EPROM, as that is how modern computers, including the laptop I was using to operate the programmer, work. As such, every instruction was byte swapped, and I didn't know, leading the CPU to jump to the wrong program location and read words that were all $FFFF, causing complete malfunction.
 
 The top half shows what I programmed into the programmer in bytes, versus the bottom half, which is what it actually programmed into the EPROM.
+
 <image src="/media/second computer/endianness issue.png" alt="Endianness Issue" width="300">
