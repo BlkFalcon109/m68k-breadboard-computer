@@ -2,7 +2,7 @@
 
 A custom-built 16-bit/32-bit breadboard computer powered by a Motorola 68000 CPU, programmed directly in 68k assembly. Built to explore computer architecture, address decoding, and bare-metal software development from the ground up.
 
-![Current Computer Version](<media/second computer/second computer.png>)
+<img src="/media/second computer/second computer.png" alt="Current Computer Version" width="300">
 
 ## Hardware Architecture
 * **CPU:** Motorola MC68HC000P-10 at 8 MHz
