@@ -5,9 +5,9 @@ A custom-built 16-bit/32-bit breadboard computer powered by a Motorola 68000 CPU
 <img src="/media/(4) second computer/second computer.png" alt="Current Computer Version" width="500">
 
 ## Notice
-While I dreamed up this build in 2023, in my freshman year of high school, and bought the parts within a few months, I did not start seriously building it until September 2026, in my senior year of high school. In 2024, I did experiment with the RAM I had, writing to and reading from it using shift registers and an Arduino, and I also planned out the basic architecture within those early years of thinking up the computer. However, no other development happened until my senior year of high school, in 2026.
+While I dreamed up this build in 2023, in my freshman year of high school, and bought the parts within a few months, I did not start seriously building it until September 2026, in my senior year of high school. In 2024, I did experiment with the RAM I had, writing to and reading from it using shift registers and an Arduino, and I also planned out the basic architecture within those early years of thinking up the computer.
 
-As such, the timeline of this project occurs from September 2026 to December 2026, with development continuing into the future. Furthermore, I only started developing this repository upon the initial success of the project, in late December, causing the large amount of commits in just a few days.
+As such, the timeline of this project occurs from September 2026 to December 2026, with development continuing into the future. Furthermore, I only started developing this repository upon the initial success of the project, in late December, causing the large amount of commits in just a few days. In the future, I will regularly update this repository as new progress is made on the computer.
 
 ## Hardware Architecture
 * **CPU:** Motorola MC68HC000P-10 at 8 MHz
