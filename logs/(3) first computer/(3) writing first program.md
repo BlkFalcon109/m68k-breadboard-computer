@@ -8,7 +8,7 @@ For the first program, I wanted something that would be simple, and I thought of
 
 After checking it over many times, since I can't easily erase the EPROM, I inputted the individual bytes of machine code into the T48 programmer I had and programmed the EPROM.
 
-<image src="/media/first computer/first program on paper.png" alt="First Program on Paper" width="300">
+<image src="/media/(3) first computer/first program on paper.png" alt="First Program on Paper" width="300">
 
 ## Plan
 At this point, I had wired up the computer, stabilized power, and programmed the EPROM, but the computer didn't work upon first turning it on. I pretty much expected this, since this was the first test of the new build, so I then just got to debugging.

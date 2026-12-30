@@ -8,7 +8,7 @@ This testing revealed that the LEDs would occasionally unlatch when the 138 sele
 
 Due to this, I rewired the glue logic cleanly, adding a 74HC32 to keep the logic sound, as shown below in logic gates and actual wiring.
 
-<image src="/media/second computer/second computer boolean glue logic.png" alt="LED Boolean Logic" width="400"><image src="/media/second computer/second computer glue logic.png" alt="LED Glue Logic" width="300">
+<image src="/media/(4) second computer/second computer boolean glue logic.png" alt="LED Boolean Logic" width="400"><image src="/media/(4) second computer/second computer glue logic.png" alt="LED Glue Logic" width="300">
 
 ## Plan
 With the glue logic now completely sound, I moved on to finishing up the rest of the computer rewire and checking on other modules before booting the computer back up.

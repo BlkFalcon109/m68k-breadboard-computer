@@ -7,7 +7,7 @@ The chip automatically sees when the power supply is stable and adds a delay bef
 
 In addition, I added two LEDs with diodes that would indicate whether the CPU was operating or in a halted state based on the external power supply conditions.
 
-<image src="/media/second computer/power supervisor module.png" alt="Power Supervisor Module" width="300">
+<image src="/media/(4) second computer/power supervisor module.png" alt="Power Supervisor Module" width="300">
 
 ## Plan
 With the glue logic for the LED latch solidified and the power supervisor module built, I then moved on to finishing up the rewiring and attempting to boot up the computer.
