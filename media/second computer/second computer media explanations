@@ -8,3 +8,4 @@ Endianess Issue - this demonstrates the issue that I discovered about the confli
 Second Computer Boolean Glue Logic - this is an image of the boolean logic behind the improved LED latch
 Second Computer Glue Logic - this is the actual wiring of the LED latch glue logic as shown in the schematic
 Power Supervisor Module - this is the power supervisor segment of the schematic resposible for handling the RESET and HALT signals on the CPU.
+Second Computer Logic Analyzer Sample - this is a sample from the logic analyzer session when I was debugging the second build of the computer
