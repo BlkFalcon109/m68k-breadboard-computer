@@ -5,3 +5,6 @@ Second computer logic analyzer probing - this demonstrates how I used a logic an
 Second computer - this photo is of the working second version of the computer, with improved glue logic and wiring, that is capable of actually executing code
 Separate ROM test - this shows how I identified the issue behind everything, by plugging my ROM into some DIP switches and LEDs and checking if it was outputting what is should've been (it wasn't)
 Endianess Issue - this demonstrates the issue that I discovered about the conflict between my EPROM programmer's little-endian mode and the m68k's big-endian operating mode
+Second Computer Boolean Glue Logic - this is an image of the boolean logic behind the improved LED latch
+Second Computer Glue Logic - this is the actual wiring of the LED latch glue logic as shown in the schematic
+Power Supervisor Module - this is the power supervisor segment of the schematic resposible for handling the RESET and HALT signals on the CPU.
