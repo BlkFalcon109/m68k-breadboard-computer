@@ -9,3 +9,8 @@ I designed the program counter so that I could write over 1 bit in the PC to sel
 * **$01FF00:** Constant Alternating Pattern
 * **$01FE00:** One-Way Knight Rider
 * **$01FC00:** Bouncing Ball Physics Simulation
+
+## External Devices
+* **CPU Usage:** $000000-$0003FF
+* **ROM Programs:** $000400-$1FFFFF
+* **LEDs:** $200000
