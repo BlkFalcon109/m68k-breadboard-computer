@@ -11,7 +11,8 @@ This revealed the main fault of the computer here, in that individual words had 
 ## Plan
 In light of this, I immediately erased the EPROM and swapped every two bytes in the programmer. Plugging in the reprogrammed EPROM into the computer automatically worked, displaying 10101010 on the LED register.
 
-<image src="/media/second computer/constant alternating pattern image.png" alt="First Program Success" width="300"><image src="/media/programs/Constant Alternating Pattern/constant alternating pattern demo gif.gif" alt="Constant Alternating Pattern" width="300">
+<image src="/media/second computer/constant alternating pattern image.png" alt="First Program Success" width="300">
+<image src="/programs/Constant Alternating Pattern/constant alternating pattern demo gif.gif" alt="Constant Alternating Pattern" width="300">
 
 ## Hindsight
 This really was the key breakthrough in the whole project, allowing me to move on from debugging to writing new programs and advancing the hardware of the computer. Moving on from this, I utilized the word programming mode of the EPROM, in comparison to the byte programming I was doing before. This allowed me to enter words with every two bytes in the correct order compared to every two bytes being swapped in byte programming mode.
