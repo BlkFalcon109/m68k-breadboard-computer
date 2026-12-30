@@ -18,4 +18,4 @@ Looking back, this is what caused issues for the next month of debugging. The T4
 
 The top half shows what I programmed into the programmer in bytes, versus the bottom half, which is what it actually programmed into the EPROM.
 
-<image src="/media/second computer/endianness issue.png" alt="Endianness Issue" width="300">
+<image src="/media/(4) second computer/endianness issue.png" alt="Endianness Issue" width="300">
